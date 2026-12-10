@@ -28,7 +28,7 @@ export function Hero() {
             <PlaybackButton className="radio-primary" label />
             <a
               className="radio-secondary"
-              href="https://play.radiosinta.com.br/"
+              href={cfg.androidAppLink}
               target="_blank"
               rel="noopener noreferrer"
             >

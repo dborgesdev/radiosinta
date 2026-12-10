@@ -7,9 +7,6 @@ import appIcons from "@/assets/app-brands.png";
 export function Sintonize() {
   const cfg = useRadioConfig();
 
-  // Link inteligente que identifica o sistema operacional no destino
-  const APP_DOWNLOAD_URL = "https://play.radiosinta.com.br/";
-
   // Texto customizado para o compartilhamento viral
   const shareText = encodeURIComponent(
     `👉 Ouça agora a ${cfg.name} — ${cfg.slogan}\nSinta a presença de Deus onde você estiver! Acesse: https://${cfg.domain}`,
@@ -35,19 +32,15 @@ export function Sintonize() {
             <span className="text-gradient-brand">Sinta a Presença de Deus</span>
           </h2>
           <p className="mt-6 text-lg text-white/70">
-            Tenha a Rádio Sinta sempre à mão. Instale nosso aplicativo oficial no seu dispositivo
-            Android, iPhone ou Windows e aproveite nossa programação em tempo real com máxima
-            qualidade.
+            Tenha a Rádio Sinta sempre à mão. Instale nosso aplicativo oficial para Android pelo
+            Google Play e aproveite nossa programação em tempo real com máxima qualidade.
           </p>
           <p className="mt-4 text-white/60">
             Em casa, no trânsito ou no trabalho, transforme seu dispositivo em um altar de adoração.
-            O aplicativo reconhece seu aparelho automaticamente e realiza a instalação sem
-            complicação.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            {/* Botão Único de Instalação Universal do App */}
-            <MagneticButton href={APP_DOWNLOAD_URL}>
+            <MagneticButton href={cfg.androidAppLink}>
               <div className="inline-flex items-center gap-3 rounded-full bg-linear-to-r from-[#00D2FF] to-[#7B5CFF] px-6 py-3.5 text-sm font-semibold text-[#03111a] shadow-[0_10px_40px_-10px_rgba(0,210,255,0.6)] hover:scale-[1.02] active:scale-98 transition-transform cursor-pointer">
                 <img src={appIcons} alt="App Icons" className="h-4 w-auto brightness-0" />
                 <span>Instalar App</span>

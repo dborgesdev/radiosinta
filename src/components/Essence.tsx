@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Music4, BookOpen, Sparkles, Radio, Instagram } from "lucide-react";
 import { GlassCard } from "@/components/ui/GlassCard";
+import { TikTokIcon } from "@/components/ui/TikTokIcon";
 import { useRadioConfig } from "@/hooks/useRadioConfig";
 
 export function Essence() {
@@ -86,7 +87,7 @@ export function Essence() {
             </GlassCard>
           </motion.div>
 
-          {/* NOVO Card 3: Redes Sociais / Instagram */}
+          {/* Card 3: Redes Sociais */}
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -106,13 +107,13 @@ export function Essence() {
                 </div>
                 <h3 className="font-display text-2xl font-bold sm:text-3xl">Conexão Diária</h3>
                 <p className="mt-4 text-white/70 text-sm sm:text-base">
-                  Sinta a presença de Deus também no Instagram. Acompanhe nossos bastidores,
-                  interaja e edifique seu feed seguindo a <strong>@radiosinta</strong>.
+                  Sinta a presença de Deus também no Instagram e no TikTok. Acompanhe nossos
+                  bastidores, interaja e edifique seu feed.
                 </p>
               </div>
 
               {/* Botão com o Degradê Colorido Premium da Rádio */}
-              <div className="mt-8">
+              <div className="mt-8 grid gap-3">
                 <a
                   href={cfg.instagramLink}
                   target="_blank"
@@ -121,6 +122,15 @@ export function Essence() {
                 >
                   <Instagram className="h-3.5 w-3.5 stroke-[2.5]" />
                   <span>Siga a @radiosinta</span>
+                </a>
+                <a
+                  href={cfg.tiktokLink}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-linear-to-r from-[#00D2FF] via-[#7B5CFF] to-[#FF3D8B] px-5 py-3.5 text-xs font-bold text-white shadow-[0_10px_25px_rgba(123,92,255,0.25)] hover:scale-[1.02] active:scale-98 transition-all hover:shadow-[0_15px_35px_rgba(255,61,139,0.35)] cursor-pointer"
+                >
+                  <TikTokIcon className="h-3.5 w-3.5" />
+                  <span>Siga a @radio.sinta</span>
                 </a>
               </div>
             </GlassCard>
