@@ -16,9 +16,9 @@ export function Header() {
           <img src={logoAsset} alt="Rádio Sinta" width={80} height={80} />
         </a>
         <nav className="header-nav" aria-label="Navegação principal">
-          {cfg.nav.map((item) => (
-            <a key={item.href} href={item.href}>
-              {item.label}
+          {cfg.nav.map(({ label, ...link }) => (
+            <a key={link.href} {...link}>
+              {label}
             </a>
           ))}
         </nav>
@@ -47,9 +47,9 @@ export function Header() {
           if (event.key === "Escape") setMenuOpen(false);
         }}
       >
-        {cfg.nav.map((item) => (
-          <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>
-            {item.label}
+        {cfg.nav.map(({ label, ...link }) => (
+          <a key={link.href} {...link} onClick={() => setMenuOpen(false)}>
+            {label}
           </a>
         ))}
         <a href="#doadores" onClick={() => setMenuOpen(false)}>

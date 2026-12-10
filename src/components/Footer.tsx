@@ -1,6 +1,7 @@
 import { Instagram, Heart, Mail } from "lucide-react";
 import { useRadioConfig } from "@/hooks/useRadioConfig";
 import logoAsset from "@/assets/logo-radio-sinta.webp";
+import { TikTokIcon } from "./ui/TikTokIcon";
 
 export function Footer() {
   const cfg = useRadioConfig();
@@ -44,6 +45,16 @@ export function Footer() {
               <Instagram className="h-4 w-4" />
             </a>
 
+            <a
+              href={cfg.tiktokLink}
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="TikTok @radio.sinta"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/70 transition-all hover:border-[#FF3D8B]/50 hover:text-[#FF3D8B]"
+            >
+              <TikTokIcon className="h-4 w-4" />
+            </a>
+
             {/* <a
               href={cfg.whatsappLink}
               target="_blank"
@@ -63,10 +74,10 @@ export function Footer() {
             Navegar
           </div>
           <ul className="space-y-3 text-sm text-white/70">
-            {cfg.nav.map((n) => (
-              <li key={n.href}>
-                <a href={n.href} className="transition-colors hover:text-white">
-                  {n.label}
+            {cfg.nav.map(({ label, ...link }) => (
+              <li key={link.href}>
+                <a {...link} className="transition-colors hover:text-white">
+                  {label}
                 </a>
               </li>
             ))}
